@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Siatema-DeGerenciamentoDe Tarefa.props" />
+</Project>
